@@ -7,7 +7,7 @@ console.log(props);
 
   return (
     <div className=' flex px-8 h-[90vh] gap-10 items-center 
-    justify-between pt-2'>
+    justify-between'>
       <LeftContent />
       <RightContent users={props.users}/>
     </div>
